@@ -1,0 +1,30 @@
+{
+  "name": "cf_ai_adventure_game",
+  "version": "1.0.0",
+  "description": "An AI-powered interactive story game built on Cloudflare Workers with Llama 3.3",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "start": "wrangler dev"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "ai",
+    "llama",
+    "interactive-fiction",
+    "durable-objects"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251127.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.51.0"
+  }
+}

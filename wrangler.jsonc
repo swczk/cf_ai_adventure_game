@@ -1,0 +1,30 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/schemas/wrangler.jsonc",
+  "name": "cf-ai-adventure-game",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-11-24",
+
+  // Enable Workers AI binding
+  "ai": {
+    "binding": "AI"
+  },
+
+  // Configure Durable Objects for game session management
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "GAME_SESSION",
+        "class_name": "GameSession",
+        "script_name": "cf-ai-adventure-game"
+      }
+    ]
+  },
+
+  // SQLite storage migration for Durable Objects
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["GameSession"]
+    }
+  ]
+}
